@@ -1,3 +1,6 @@
+#This is only a backup file#
+
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -11,13 +14,13 @@
   <link rel="stylesheet" href="demo1.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
+  
 <body>
   <!-- Noise Texture Overlay -->
   <div class="noise-overlay"></div>
-
   <main class="bento-grid">
-    <!-- 1. Profile Card (Large) -->
+  
+    <!-- 1. Profile Hero Card (Large 2x2) -->
     <div class="card card-profile">
       <div class="profile-header">
         <img src="IMG_20250328_215334_848.webp" alt="Rathod Yuvraj" class="profile-img">
@@ -38,7 +41,7 @@
       </div>
     </div>
 
-    <!-- 2. Socials (Small) -->
+    <!-- 2. Socials (Row 1, Cols 3-4) -->
     <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="card card-social github">
       <i class="fa-brands fa-github card-icon"></i>
       <span>GitHub</span>
@@ -47,17 +50,47 @@
       <i class="fa-brands fa-linkedin card-icon"></i>
       <span>LinkedIn</span>
     </a>
+
+    <!-- 3. Social & Theme Toggle (Row 2, Cols 3-4) -->
     <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="card card-social twitter">
       <i class="fa-brands fa-x-twitter card-icon"></i>
       <span>Twitter</span>
     </a>
 
-    <!-- 3. Tech Stack (Medium - Marquee) -->
+    <button id="themeToggle" class="card card-theme" aria-label="Toggle Theme">
+      <span class="theme-icon">☀️</span>
+      <span class="theme-label">Theme</span>
+    </button>
+
+    <!-- 4. Featured Project (Row 3, Cols 1-2) -->
+    <div class="card card-project" id="projects">
+      <div class="project-info">
+        <span class="tag">Featured Project</span>
+        <h3>Dev Portfolio v2</h3>
+        <p>A modern, high-performance portfolio website built with vanilla stack.</p>
+        <a href="#" class="btn btn-outline" style="margin-top: 0.85rem; width: fit-content;">Explore</a>
+      </div>
+      <div class="project-preview">
+        <div class="project-preview-mock">
+          <div class="mock-dots">
+            <div class="mock-dot"></div>
+            <div class="mock-dot"></div>
+            <div class="mock-dot"></div>
+          </div>
+          <div class="mock-lines">
+            <div class="mock-line w-70"></div>
+            <div class="mock-line w-40"></div>
+            <div class="mock-line w-85"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Tech Stack Marquee (Row 3, Cols 3-4) -->
     <div class="card card-tech">
       <h3>Tech Stack</h3>
       <div class="marquee-wrapper">
         <div class="marquee-track">
-          <!-- Duplicated for seamless loop -->
           <span class="tech-item"><i class="fa-brands fa-js"></i> JS</span>
           <span class="tech-item"><i class="fa-brands fa-react"></i> React</span>
           <span class="tech-item"><i class="fa-brands fa-python"></i> Python</span>
@@ -66,7 +99,7 @@
           <span class="tech-item"><i class="fa-brands fa-git-alt"></i> Git</span>
           <span class="tech-item"><i class="fa-brands fa-figma"></i> Figma</span>
           <span class="tech-item"><i class="fa-brands fa-node-js"></i> Node</span>
-          <!-- Duplicate -->
+          <!-- Duplicate for seamless scroll -->
           <span class="tech-item"><i class="fa-brands fa-js"></i> JS</span>
           <span class="tech-item"><i class="fa-brands fa-react"></i> React</span>
           <span class="tech-item"><i class="fa-brands fa-python"></i> Python</span>
@@ -79,63 +112,52 @@
       </div>
     </div>
 
-    <!-- 4. Experience (Tall) -->
+    <!-- 6. Certifications (Row 4, Cols 1-2) -->
+    <div class="card card-certs">
+      <h3>Certifications 📜</h3>
+      <div class="cert-list">
+        <div class="cert-item">
+          <div class="cert-icon">🌐</div>
+          <div>
+            <h4>Google Play Store Listing </h4>
+            <span>Google play Academy</span>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon">📊</div>
+          <div>
+            <h4>Excel Mastery</h4>
+            <span>TIMESPRO</span>
+          </div>  
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon">🤖</div>
+          <div>
+            <h4>Artificial Intelligence Fundamentals</h4>
+            <span>IBM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Experience (Row 4, Col 3) -->
     <div class="card card-experience">
       <h3>Experience</h3>
       <div class="timeline-list">
         <div class="timeline-entry">
           <span class="year">2024-Present</span>
           <h4>Computer Engineering</h4>
-          <p class="role">Excellence in Code</p>
+          <p class="role">Diploma</p>
         </div>
         <div class="timeline-entry">
-          <span class="year">2023-2024</span>
-          <h4>Web Designer</h4>
-          <p class="role">Freelance Projects</p>
+          <span class="year">2020-2024</span>
+          <h4>Secondary Education</h4>
+          <p class="role">Senior Secondary School Certificate (SSCE)</p>
         </div>
       </div>
     </div>
 
-    <!-- 5. Featured Project (Wide) -->
-    <div class="card card-project" id="projects">
-      <div class="project-info">
-        <span class="tag">Featured Project</span>
-        <h3>Dev Portfolio v2</h3>
-        <p>A modern, high-performance portfolio website built with vanilla stack.</p>
-        <a href="#" class="btn btn-outline" style="margin-top: 1rem; width: fit-content;">Explore</a>
-      </div>
-      <div class="project-preview"></div>
-    </div>
-
-    <!-- 6. Certificates (Wide) -->
-    <div class="card card-certs">
-      <h3>Certifications 📜</h3>
-      <div class="cert-list">
-        <div class="cert-item">
-          <div class="cert-icon">☁️</div>
-          <div>
-            <h4>Microsoft Azure AI</h4>
-            <span>Fundamentals (AI-900)</span>
-          </div>
-        </div>
-        <div class="cert-item">
-          <div class="cert-icon">🐍</div>
-          <div>
-            <h4>Python for Data Science</h4>
-            <span>IBM Skills Network</span>
-          </div>
-        </div>
-        <div class="cert-item">
-          <div class="cert-icon">🤖</div>
-          <div>
-            <h4>Machine Learning</h4>
-            <span>Stanford Online</span>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 7. Location / Clock (Small) -->
+    <!-- 8. Location / Clock (Row 4, Col 4) -->
     <div class="card card-location">
       <div class="map-visual"></div>
       <div class="location-text">
@@ -143,11 +165,6 @@
         <span class="loc-label">IN, Asia</span>
       </div>
     </div>
-
-    <!-- 8. Dark Mode Toggle (Small) -->
-    <button id="themeToggle" class="card card-theme" aria-label="Toggle Theme">
-      <span class="theme-icon">☀️</span>
-    </button>
   </main>
 
   <footer class="site-footer">
@@ -190,14 +207,19 @@
     setInterval(updateClock, 1000);
     updateClock();
 
-    // --- 3D Tilt & Spotlight Effect (Performance Optimized) ---
-    if (window.matchMedia("(hover: hover)").matches) {
-      const cards = document.querySelectorAll('.card');
+    // --- Staggered Entrance + 3D Tilt & Spotlight Effect ---
+    const cards = document.querySelectorAll('.card');
 
-      cards.forEach((card, index) => {
-        card.style.animationDelay = `${index * 80}ms`;
-        card.classList.add('fade-in-up');
+    cards.forEach((card, index) => {
+      card.style.setProperty('--order', index);
 
+      card.addEventListener('animationend', () => {
+        card.style.animation = 'none';
+        card.style.opacity = '1';
+        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+      }, { once: true });
+
+      if (window.matchMedia("(hover: hover)").matches) {
         let rect = null;
         let ticking = false;
 
@@ -217,10 +239,10 @@
 
               const centerX = rect.width / 2;
               const centerY = rect.height / 2;
-              const rotateX = ((y - centerY) / centerY) * -5;
-              const rotateY = ((x - centerX) / centerX) * 5;
+              const rotateX = ((y - centerY) / centerY) * -6;
+              const rotateY = ((x - centerX) / centerX) * 6;
 
-              card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.015, 1.015, 1.015)`;
+              card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.02, 1.02, 1.02)`;
               ticking = false;
             });
             ticking = true;
@@ -235,8 +257,8 @@
         card.addEventListener('mouseenter', onMouseEnter);
         card.addEventListener('mousemove', onMouseMove);
         card.addEventListener('mouseleave', onMouseLeave);
-      });
-    }
+      }
+    });
 
     // --- Status Cycler ---
     const statuses = ["Available for work", "Listening to Lo-Fi", "Building web apps..."];
@@ -258,7 +280,24 @@
 
 </html>
 
-----------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
 
 /* 🍱 Bento Grid Design System */
 
@@ -268,14 +307,14 @@
   /* Dark Mode (Default) */
   --bg-page: #050505;
   --bg-card: #121212;
-  --bg-card-hover: #1e1e1e;
+  --bg-card-hover: #1c1c1e;
   --text-primary: #ffffff;
-  --text-secondary: #a3a3a3;
+  --text-secondary: #a1a1aa;
   --accent: #818cf8;
   --border: rgba(255, 255, 255, 0.08);
 
-  --gap: 1.5rem;
-  --radius: 24px;
+  --gap: 1.25rem;
+  --radius: 20px;
   --transition: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
@@ -284,10 +323,10 @@ body.light {
   --bg-card: #ffffff;
   --bg-card-hover: #f1f5f9;
   --text-primary: #0f172a;
-  --text-secondary: #475569;
+  --text-secondary: #64748b;
   --accent: #4f46e5;
-  --border: rgba(0, 0, 0, 0.06);
-  --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --border: rgba(0, 0, 0, 0.08);
+  --card-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
 }
 
 /* Reset */
@@ -308,13 +347,14 @@ body {
   color: var(--text-primary);
   font-family: var(--font-main);
   line-height: 1.5;
-  padding: 2rem;
+  padding: 2rem 1.5rem;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   transition: background-color 0.5s ease, color 0.5s ease;
   position: relative;
+  overflow-x: hidden;
 }
 
 /* Subtle Grid Pattern Overlay */
@@ -328,7 +368,7 @@ body::before {
   z-index: -1;
   background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 50px 50px;
+  background-size: 40px 40px;
   pointer-events: none;
 }
 
@@ -337,183 +377,23 @@ body.light::before {
     linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
 }
 
-/* Grid Container */
-.bento-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-auto-rows: minmax(180px, auto);
-  gap: var(--gap);
-  max-width: 1200px;
-  width: 100%;
-  margin-bottom: 3rem;
-}
-
-/* Card Base */
-.card {
-  background-color: var(--bg-card);
-  border-radius: var(--radius);
-  border: 1px solid var(--border);
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.4s var(--transition), box-shadow 0.4s var(--transition), background-color 0.4s, border-color 0.3s;
-  overflow: hidden;
-  position: relative;
-  text-decoration: none;
-  color: inherit;
-  box-shadow: var(--card-shadow, none);
-  will-change: transform;
-}
-
-.card:hover {
-  transform: translateY(-4px) scale(1.01);
-  background-color: var(--bg-card-hover);
-  border-color: rgba(255, 255, 255, 0.2);
-  z-index: 10;
-  box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.2);
-}
-
-body.light .card:hover {
-  border-color: rgba(0, 0, 0, 0.1);
-}
-
-/* Spotlight pseudo-element */
-.card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: radial-gradient(800px circle at var(--x, 50%) var(--y, 50%), rgba(255, 255, 255, 0.06), transparent 40%);
-  opacity: 0;
-  transition: opacity 0.5s;
+/* Floating Ambient Mesh Animation */
+body::after {
+  content: "";
+  position: fixed;
+  top: 20%;
+  left: 30%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(129, 140, 248, 0.12) 0%, transparent 70%);
   pointer-events: none;
-  z-index: 2;
+  z-index: -1;
+  animation: floatGlow 12s ease-in-out infinite alternate;
 }
 
-body.light .card::before {
-  background: radial-gradient(800px circle at var(--x, 50%) var(--y, 50%), rgba(0, 0, 0, 0.04), transparent 40%);
-}
-
-.card:hover::before {
-  opacity: 1;
-}
-
-/* --- Specific Cards --- */
-
-/* 1. Profile */
-.card-profile {
-  grid-column: span 2;
-  grid-row: span 2;
-  justify-content: space-between;
-}
-
-.profile-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 2rem;
-}
-
-.profile-img {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid var(--border);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
-}
-
-.status-badge {
-  font-size: 0.8rem;
-  background: rgba(34, 197, 94, 0.1);
-  color: #4ade80;
-  padding: 6px 12px;
-  border-radius: 20px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 500;
-  border: 1px solid rgba(74, 222, 128, 0.2);
-}
-
-.pulse {
-  width: 8px;
-  height: 8px;
-  background: #4ade80;
-  border-radius: 50%;
-  animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-  0% {
-    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.4);
-  }
-
-  70% {
-    box-shadow: 0 0 0 10px rgba(74, 222, 128, 0);
-  }
-
-  100% {
-    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0);
-  }
-}
-
-.profile-content h1 {
-  font-size: 2.5rem;
-  font-weight: 700;
-  letter-spacing: -1px;
-  margin-bottom: 0.5rem;
-}
-
-.profile-content h2 {
-  font-size: 1.2rem;
-  color: var(--text-secondary);
-  font-weight: 400;
-  margin-bottom: 1.5rem;
-}
-
-.action-buttons {
-  display: flex;
-  gap: 1rem;
-  margin-top: 1.5rem;
-}
-
-.btn {
-  padding: 12px 24px;
-  border-radius: 12px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.2s;
-  font-size: 0.95rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.btn-primary {
-  background: var(--text-primary);
-  color: var(--bg-page);
-}
-
-.btn-primary:hover {
-  opacity: 0.9;
-  transform: translateY(-2px);
-}
-
-.btn-outline {
-  border: 1px solid var(--border);
-  color: var(--text-primary);
-}
-
-.btn-outline:hover {
-  border-color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.05);
-}
-
-body.light .btn-outline:hover {
-  background: rgba(0, 0, 0, 0.05);
+@keyframes floatGlow {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(60px, 40px) scale(1.2); }
 }
 
 /* Noise Overlay */
@@ -529,121 +409,276 @@ body.light .btn-outline:hover {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
 }
 
-/* 2. Socials & Theme */
+/* 4x4 Bento Grid Container */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: minmax(160px, auto);
+  gap: var(--gap);
+  max-width: 1140px;
+  width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+/* Card Base & Staggered Entrance Animation */
+.card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s var(--transition), box-shadow 0.4s var(--transition), background-color 0.4s, border-color 0.3s;
+  overflow: hidden;
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: var(--card-shadow, none);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: cardEntrance 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation-delay: calc(var(--order, 0) * 0.08s);
+}
+
+@keyframes cardEntrance {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card:hover {
+  background-color: var(--bg-card-hover);
+  border-color: rgba(255, 255, 255, 0.22);
+  z-index: 10;
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.3);
+}
+
+body.light .card:hover {
+  border-color: rgba(0, 0, 0, 0.12);
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.08);
+}
+
+/* Cursor Spotlight Effect */
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(600px circle at var(--x, 50%) var(--y, 50%), rgba(255, 255, 255, 0.07), transparent 40%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+body.light .card::before {
+  background: radial-gradient(600px circle at var(--x, 50%) var(--y, 50%), rgba(99, 102, 241, 0.08), transparent 40%);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+/* --- Specific Cards Layout & Placement --- */
+
+/* 1. Profile Hero (2x2) */
+.card-profile {
+  grid-column: span 2;
+  grid-row: span 2;
+  justify-content: space-between;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.profile-img {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.card-profile:hover .profile-img {
+  transform: scale(1.05);
+}
+
+.status-badge {
+  font-size: 0.78rem;
+  background: rgba(34, 197, 94, 0.1);
+  color: #4ade80;
+  padding: 5px 12px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  border: 1px solid rgba(74, 222, 128, 0.25);
+}
+
+.pulse {
+  width: 8px;
+  height: 8px;
+  background: #4ade80;
+  border-radius: 50%;
+  animation: statusPulse 2s infinite;
+}
+
+@keyframes statusPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(74, 222, 128, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0);
+  }
+}
+
+.profile-content h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 0.35rem;
+  background: linear-gradient(135deg, var(--text-primary) 60%, var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.profile-content h2 {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.profile-content p {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: var(--text-primary);
+  color: var(--bg-page);
+  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.15);
+}
+
+body.light .btn-primary {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.btn-outline:hover {
+  border-color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-2px);
+}
+
+body.light .btn-outline:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* 2. Socials & Theme Toggle (1x1 each) */
 .card-social {
+  grid-column: span 1;
+  grid-row: span 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  gap: 0.75rem;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.card-social span {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color 0.2s ease;
+}
+
+.card-social:hover span {
+  color: var(--text-primary);
 }
 
 .card-icon {
-  font-size: 2rem;
-  transition: transform 0.2s ease;
+  font-size: 1.8rem;
+  transition: transform 0.3s var(--transition), color 0.3s ease;
 }
 
 .card-social:hover .card-icon {
-  transform: scale(1.15);
+  transform: scale(1.18) translateY(-2px);
+  color: var(--accent);
 }
 
 .card-theme {
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 2rem;
-  border: 1px solid var(--border);
-  background-color: var(--bg-card);
-}
-
-/* 3. Tech Stack Marquee */
-.card-tech h3 {
-  margin-bottom: 1.25rem;
-}
-
-.marquee-wrapper {
-  overflow: hidden;
-  white-space: nowrap;
-  position: relative;
-  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
-}
-
-.marquee-track {
-  display: inline-flex;
-  gap: 1rem;
-  animation: scroll 20s linear infinite;
-}
-
-.marquee-track:hover {
-  animation-play-state: paused;
-}
-
-@keyframes scroll {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-.tech-item {
-  flex-shrink: 0;
-  font-size: 0.85rem;
-  font-weight: 500;
-  padding: 6px 14px;
-  background: var(--bg-page);
-  border-radius: 8px;
-  color: var(--text-secondary);
-  border: 1px solid var(--border);
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-/* 4. Experience */
-.card-experience {
   grid-column: span 1;
   grid-row: span 1;
-}
-
-.card-experience h3 {
-  margin-bottom: 1.5rem;
-}
-
-.timeline-list {
+  cursor: pointer;
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border: 1px solid var(--border);
+  background-color: var(--bg-card);
+  transition: transform 0.3s var(--transition), border-color 0.3s ease;
+  padding: 1rem;
 }
 
-.timeline-entry {
-  padding-left: 1rem;
-  border-left: 2px solid var(--border);
+.card-theme .theme-icon {
+  font-size: 1.8rem;
 }
 
-.timeline-entry .year {
-  font-size: 0.8rem;
-  color: var(--accent);
-  font-weight: 600;
-  display: block;
-  margin-bottom: 4px;
-}
-
-.timeline-entry h4 {
-  font-size: 1rem;
-  font-weight: 600;
-}
-
-.timeline-entry .role {
-  font-size: 0.9rem;
+.card-theme .theme-label {
+  font-size: 0.75rem;
+  font-weight: 500;
   color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
-/* 5. Featured Project */
+.card-theme:hover {
+  transform: rotate(10deg) scale(1.05);
+}
+
+/* 3. Featured Project (2x1 wide) */
 .card-project {
   grid-column: span 2;
   grid-row: span 1;
@@ -653,73 +688,190 @@ body.light .btn-outline:hover {
 }
 
 .project-info {
-  padding: 2rem;
-  flex: 1;
+  padding: 1.5rem;
+  flex: 1.2;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-.project-preview {
-  flex: 1;
-  background: linear-gradient(135deg, var(--bg-card-hover), var(--bg-page));
-  position: relative;
-  overflow: hidden;
+.project-info h3 {
+  font-size: 1.25rem;
+  margin: 4px 0 6px 0;
 }
 
-.project-preview::after {
-  content: '';
-  position: absolute;
-  width: 80%;
-  height: 80%;
-  background: var(--bg-page);
-  border-radius: 12px;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-  opacity: 0.5;
+.project-info p {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.project-preview {
+  flex: 1;
+  background: linear-gradient(135deg, rgba(129, 140, 248, 0.12), var(--bg-page));
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-preview-mock {
+  width: 85%;
+  height: 75%;
+  background: var(--bg-card);
+  border-radius: 10px;
   border: 1px solid var(--border);
+  padding: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform 0.4s var(--transition);
+}
+
+.mock-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.mock-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--border);
+}
+
+.mock-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.mock-line {
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+body.light .mock-line {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.mock-line.w-70 { width: 70%; }
+.mock-line.w-40 { width: 40%; background: var(--accent); opacity: 0.6; }
+.mock-line.w-85 { width: 85%; }
+
+.card-project:hover .project-preview-mock {
+  transform: translateY(-4px) scale(1.03);
 }
 
 .tag {
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 1.2px;
   color: var(--accent);
   font-weight: 700;
-  margin-bottom: 8px;
 }
 
-/* 6. Certifications */
+/* 4. Tech Stack Marquee (2x1 wide) */
+.card-tech {
+  grid-column: span 2;
+  grid-row: span 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.card-tech h3 {
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+}
+
+.marquee-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.marquee-track {
+  display: inline-flex;
+  gap: 0.75rem;
+  animation: scrollMarquee 22s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.tech-item {
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  background: var(--bg-page);
+  border-radius: 8px;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.tech-item i {
+  font-size: 1rem;
+  color: var(--accent);
+}
+
+.tech-item:hover {
+  color: var(--text-primary);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+/* 5. Certifications (2x1 wide) */
 .card-certs {
   grid-column: span 2;
   grid-row: span 1;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: center;
+  padding: 1.5rem;
 }
 
 .card-certs h3 {
-  margin-bottom: 1rem;
-  font-size: 1.25rem;
+  margin-bottom: 0.85rem;
+  font-size: 1.15rem;
 }
 
 .cert-list {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.55rem;
 }
 
 .cert-item {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  padding: 0.75rem 1rem;
+  gap: 0.75rem;
+  padding: 0.55rem 0.85rem;
   background: rgba(255, 255, 255, 0.03);
-  border-radius: 12px;
+  border-radius: 10px;
   border: 1px solid var(--border);
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
 
 body.light .cert-item {
@@ -727,35 +879,80 @@ body.light .cert-item {
 }
 
 .cert-item:hover {
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.07);
   transform: translateX(4px);
+  border-color: rgba(255, 255, 255, 0.15);
 }
 
 body.light .cert-item:hover {
   background: rgba(0, 0, 0, 0.04);
+  border-color: rgba(0, 0, 0, 0.1);
 }
 
 .cert-icon {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .cert-item h4 {
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   font-weight: 600;
   color: var(--text-primary);
   line-height: 1.2;
 }
 
 .cert-item span {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* 6. Experience (1x1) */
+.card-experience {
+  grid-column: span 1;
+  grid-row: span 1;
+  padding: 1.5rem;
+}
+
+.card-experience h3 {
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.timeline-entry {
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--accent);
+}
+
+.timeline-entry .year {
+  font-size: 0.72rem;
+  color: var(--accent);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.timeline-entry h4 {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.timeline-entry .role {
   font-size: 0.8rem;
   color: var(--text-secondary);
 }
 
-/* 7. Live Clock & Location Widget */
+/* 7. Live Clock & Location Widget (1x1) */
 .card-location {
+  grid-column: span 1;
+  grid-row: span 1;
   position: relative;
   padding: 0;
   overflow: hidden;
@@ -764,8 +961,8 @@ body.light .cert-item:hover {
 .map-visual {
   width: 100%;
   height: 100%;
-  min-height: 180px;
-  background: #1a1a1a;
+  min-height: 160px;
+  background: #18181b;
   background-image: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.15) 1px, transparent 1px);
   background-size: 16px 16px;
   opacity: 0.4;
@@ -779,7 +976,7 @@ body.light .map-visual {
 .location-text {
   position: absolute;
   inset: 0;
-  padding: 1.5rem;
+  padding: 1.25rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -789,31 +986,31 @@ body.light .map-visual {
 }
 
 #live-clock {
-  font-size: 2rem;
+  font-size: 1.6rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.5px;
   color: var(--text-primary);
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(8px);
-  padding: 4px 12px;
-  border-radius: 10px;
+  padding: 4px 10px;
+  border-radius: 8px;
   border: 1px solid var(--border);
 }
 
 body.light #live-clock {
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.75);
 }
 
 .loc-label {
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   font-weight: 600;
   opacity: 0.85;
   text-transform: uppercase;
   letter-spacing: 1px;
   background: var(--bg-card);
-  padding: 4px 10px;
-  border-radius: 20px;
+  padding: 3px 8px;
+  border-radius: 12px;
   border: 1px solid var(--border);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
@@ -825,29 +1022,22 @@ body.light #live-clock {
 /* Footer */
 .site-footer {
   color: var(--text-secondary);
-  font-size: 0.9rem;
-  margin-top: 2rem;
+  font-size: 0.85rem;
+  margin-top: 1.5rem;
   text-align: center;
 }
 
-/* Animations */
-.fade-in-up {
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeInUp 0.6s var(--transition) forwards;
-}
-
-@keyframes fadeInUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Responsive Grid */
+/* Responsive Grid Adjustments */
 @media (max-width: 1024px) {
   .bento-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-profile,
+  .card-project,
+  .card-certs,
+  .card-tech {
+    grid-column: span 2;
   }
 }
 
@@ -861,7 +1051,10 @@ body.light #live-clock {
   .card-project,
   .card-experience,
   .card-certs,
-  .card-tech {
+  .card-tech,
+  .card-social,
+  .card-location,
+  .card-theme {
     grid-column: span 1;
     grid-row: auto;
   }
@@ -871,7 +1064,7 @@ body.light #live-clock {
   }
 
   .project-preview {
-    height: 150px;
+    height: 140px;
   }
 
   body {
