@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rathod Yuvraj | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="demo1.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- Noise Texture Overlay -->
+  <div class="noise-overlay"></div>
+
+  <main class="bento-grid">
+    <!-- 1. Profile Card (Large) -->
+    <div class="card card-profile">
+      <div class="profile-header">
+        <img src="IMG_20250328_215334_848.webp" alt="Rathod Yuvraj" class="profile-img">
+        <div class="status-badge">
+          <span class="pulse"></span>
+          <span id="status-text">Available for work</span>
+        </div>
+      </div>
+      <div class="profile-content">
+        <h1>Rathod Yuvraj</h1>
+        <h2>Software Enthusiast & Web Developer</h2>
+        <p>Passionate about building functional, beautiful, and accessible web experiences. Turning coffee into code
+          since 2024.</p>
+        <div class="action-buttons">
+          <a href="mailto:your.email@example.com" class="btn btn-primary">Contact Me</a>
+          <a href="#projects" class="btn btn-outline">View Work</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Socials (Small) -->
+    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="card card-social github">
+      <i class="fa-brands fa-github card-icon"></i>
+      <span>GitHub</span>
+    </a>
+    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="card card-social linkedin">
+      <i class="fa-brands fa-linkedin card-icon"></i>
+      <span>LinkedIn</span>
+    </a>
+    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" class="card card-social twitter">
+      <i class="fa-brands fa-x-twitter card-icon"></i>
+      <span>Twitter</span>
+    </a>
+
+    <!-- 3. Tech Stack (Medium - Marquee) -->
+    <div class="card card-tech">
+      <h3>Tech Stack</h3>
+      <div class="marquee-wrapper">
+        <div class="marquee-track">
+          <!-- Duplicated for seamless loop -->
+          <span class="tech-item"><i class="fa-brands fa-js"></i> JS</span>
+          <span class="tech-item"><i class="fa-brands fa-react"></i> React</span>
+          <span class="tech-item"><i class="fa-brands fa-python"></i> Python</span>
+          <span class="tech-item"><i class="fa-brands fa-html5"></i> HTML5</span>
+          <span class="tech-item"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+          <span class="tech-item"><i class="fa-brands fa-git-alt"></i> Git</span>
+          <span class="tech-item"><i class="fa-brands fa-figma"></i> Figma</span>
+          <span class="tech-item"><i class="fa-brands fa-node-js"></i> Node</span>
+          <!-- Duplicate -->
+          <span class="tech-item"><i class="fa-brands fa-js"></i> JS</span>
+          <span class="tech-item"><i class="fa-brands fa-react"></i> React</span>
+          <span class="tech-item"><i class="fa-brands fa-python"></i> Python</span>
+          <span class="tech-item"><i class="fa-brands fa-html5"></i> HTML5</span>
+          <span class="tech-item"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+          <span class="tech-item"><i class="fa-brands fa-git-alt"></i> Git</span>
+          <span class="tech-item"><i class="fa-brands fa-figma"></i> Figma</span>
+          <span class="tech-item"><i class="fa-brands fa-node-js"></i> Node</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Experience (Tall) -->
+    <div class="card card-experience">
+      <h3>Experience</h3>
+      <div class="timeline-list">
+        <div class="timeline-entry">
+          <span class="year">2024-Present</span>
+          <h4>Computer Engineering</h4>
+          <p class="role">Excellence in Code</p>
+        </div>
+        <div class="timeline-entry">
+          <span class="year">2023-2024</span>
+          <h4>Web Designer</h4>
+          <p class="role">Freelance Projects</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Featured Project (Wide) -->
+    <div class="card card-project" id="projects">
+      <div class="project-info">
+        <span class="tag">Featured Project</span>
+        <h3>Dev Portfolio v2</h3>
+        <p>A modern, high-performance portfolio website built with vanilla stack.</p>
+        <a href="#" class="btn btn-outline" style="margin-top: 1rem; width: fit-content;">Explore</a>
+      </div>
+      <div class="project-preview"></div>
+    </div>
+
+    <!-- 6. Certificates (Wide) -->
+    <div class="card card-certs">
+      <h3>Certifications 📜</h3>
+      <div class="cert-list">
+        <div class="cert-item">
+          <div class="cert-icon">☁️</div>
+          <div>
+            <h4>Microsoft Azure AI</h4>
+            <span>Fundamentals (AI-900)</span>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon">🐍</div>
+          <div>
+            <h4>Python for Data Science</h4>
+            <span>IBM Skills Network</span>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-icon">🤖</div>
+          <div>
+            <h4>Machine Learning</h4>
+            <span>Stanford Online</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Location / Clock (Small) -->
+    <div class="card card-location">
+      <div class="map-visual"></div>
+      <div class="location-text">
+        <span id="live-clock">00:00 AM</span>
+        <span class="loc-label">IN, Asia</span>
+      </div>
+    </div>
+
+    <!-- 8. Dark Mode Toggle (Small) -->
+    <button id="themeToggle" class="card card-theme" aria-label="Toggle Theme">
+      <span class="theme-icon">☀️</span>
+    </button>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Rathod Yuvraj. Crafted with care.</p>
+  </footer>
+
+  <script>
+    // --- Theme Toggle Logic ---
+    const toggleBtn = document.getElementById('themeToggle');
+    const icon = toggleBtn ? toggleBtn.querySelector('.theme-icon') : null;
+
+    function setTheme(theme) {
+      document.body.className = theme;
+      localStorage.setItem('bento-theme', theme);
+      if (icon) {
+        icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+      }
+    }
+
+    const savedTheme = localStorage.getItem('bento-theme') || 'dark';
+    setTheme(savedTheme);
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const currentTheme = document.body.classList.contains('light') ? 'light' : 'dark';
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        setTheme(newTheme);
+      });
+    }
+
+    // --- Live Clock ---
+    function updateClock() {
+      const now = new Date();
+      const timeString = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+      const clockEl = document.getElementById('live-clock');
+      if (clockEl) {
+        clockEl.textContent = timeString;
+      }
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    // --- 3D Tilt & Spotlight Effect (Performance Optimized) ---
+    if (window.matchMedia("(hover: hover)").matches) {
+      const cards = document.querySelectorAll('.card');
+
+      cards.forEach((card, index) => {
+        card.style.animationDelay = `${index * 80}ms`;
+        card.classList.add('fade-in-up');
+
+        let rect = null;
+        let ticking = false;
+
+        const onMouseEnter = () => {
+          rect = card.getBoundingClientRect();
+        };
+
+        const onMouseMove = (e) => {
+          if (!rect) rect = card.getBoundingClientRect();
+          if (!ticking) {
+            requestAnimationFrame(() => {
+              const x = e.clientX - rect.left;
+              const y = e.clientY - rect.top;
+
+              card.style.setProperty('--x', `${x}px`);
+              card.style.setProperty('--y', `${y}px`);
+
+              const centerX = rect.width / 2;
+              const centerY = rect.height / 2;
+              const rotateX = ((y - centerY) / centerY) * -5;
+              const rotateY = ((x - centerX) / centerX) * 5;
+
+              card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.015, 1.015, 1.015)`;
+              ticking = false;
+            });
+            ticking = true;
+          }
+        };
+
+        const onMouseLeave = () => {
+          rect = null;
+          card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+        };
+
+        card.addEventListener('mouseenter', onMouseEnter);
+        card.addEventListener('mousemove', onMouseMove);
+        card.addEventListener('mouseleave', onMouseLeave);
+      });
+    }
+
+    // --- Status Cycler ---
+    const statuses = ["Available for work", "Listening to Lo-Fi", "Building web apps..."];
+    let statusIndex = 0;
+    const statusEl = document.getElementById('status-text');
+
+    if (statusEl) {
+      setInterval(() => {
+        statusIndex = (statusIndex + 1) % statuses.length;
+        statusEl.style.opacity = '0';
+        setTimeout(() => {
+          statusEl.textContent = statuses[statusIndex];
+          statusEl.style.opacity = '1';
+        }, 500);
+      }, 4000);
+    }
+  </script>
+</body>
+
+</html>
+
+----------------------------------------------------------------------------
+
+/* 🍱 Bento Grid Design System */
+
+:root {
+  --font-main: 'Outfit', sans-serif;
+
+  /* Dark Mode (Default) */
+  --bg-page: #050505;
+  --bg-card: #121212;
+  --bg-card-hover: #1e1e1e;
+  --text-primary: #ffffff;
+  --text-secondary: #a3a3a3;
+  --accent: #818cf8;
+  --border: rgba(255, 255, 255, 0.08);
+
+  --gap: 1.5rem;
+  --radius: 24px;
+  --transition: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+body.light {
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --accent: #4f46e5;
+  --border: rgba(0, 0, 0, 0.06);
+  --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-page);
+  background:
+    radial-gradient(circle at 0% 0%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 100% 100%, rgba(168, 85, 247, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(16, 16, 16, 0) 0%, rgba(0, 0, 0, 0.2) 100%),
+    var(--bg-page);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  line-height: 1.5;
+  padding: 2rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  position: relative;
+}
+
+/* Subtle Grid Pattern Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+}
+
+body.light::before {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+}
+
+/* Grid Container */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: minmax(180px, auto);
+  gap: var(--gap);
+  max-width: 1200px;
+  width: 100%;
+  margin-bottom: 3rem;
+}
+
+/* Card Base */
+.card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s var(--transition), box-shadow 0.4s var(--transition), background-color 0.4s, border-color 0.3s;
+  overflow: hidden;
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: var(--card-shadow, none);
+  will-change: transform;
+}
+
+.card:hover {
+  transform: translateY(-4px) scale(1.01);
+  background-color: var(--bg-card-hover);
+  border-color: rgba(255, 255, 255, 0.2);
+  z-index: 10;
+  box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.2);
+}
+
+body.light .card:hover {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Spotlight pseudo-element */
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(800px circle at var(--x, 50%) var(--y, 50%), rgba(255, 255, 255, 0.06), transparent 40%);
+  opacity: 0;
+  transition: opacity 0.5s;
+  pointer-events: none;
+  z-index: 2;
+}
+
+body.light .card::before {
+  background: radial-gradient(800px circle at var(--x, 50%) var(--y, 50%), rgba(0, 0, 0, 0.04), transparent 40%);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+/* --- Specific Cards --- */
+
+/* 1. Profile */
+.card-profile {
+  grid-column: span 2;
+  grid-row: span 2;
+  justify-content: space-between;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.status-badge {
+  font-size: 0.8rem;
+  background: rgba(34, 197, 94, 0.1);
+  color: #4ade80;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  border: 1px solid rgba(74, 222, 128, 0.2);
+}
+
+.pulse {
+  width: 8px;
+  height: 8px;
+  background: #4ade80;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(74, 222, 128, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(74, 222, 128, 0);
+  }
+}
+
+.profile-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 0.5rem;
+}
+
+.profile-content h2 {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: var(--text-primary);
+  color: var(--bg-page);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.btn-outline:hover {
+  border-color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+body.light .btn-outline:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* Noise Overlay */
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* 2. Socials & Theme */
+.card-social {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+.card-icon {
+  font-size: 2rem;
+  transition: transform 0.2s ease;
+}
+
+.card-social:hover .card-icon {
+  transform: scale(1.15);
+}
+
+.card-theme {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  border: 1px solid var(--border);
+  background-color: var(--bg-card);
+}
+
+/* 3. Tech Stack Marquee */
+.card-tech h3 {
+  margin-bottom: 1.25rem;
+}
+
+.marquee-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.marquee-track {
+  display: inline-flex;
+  gap: 1rem;
+  animation: scroll 20s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.tech-item {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 6px 14px;
+  background: var(--bg-page);
+  border-radius: 8px;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* 4. Experience */
+.card-experience {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.card-experience h3 {
+  margin-bottom: 1.5rem;
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.timeline-entry {
+  padding-left: 1rem;
+  border-left: 2px solid var(--border);
+}
+
+.timeline-entry .year {
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.timeline-entry h4 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.timeline-entry .role {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* 5. Featured Project */
+.card-project {
+  grid-column: span 2;
+  grid-row: span 1;
+  display: flex;
+  flex-direction: row;
+  padding: 0;
+}
+
+.project-info {
+  padding: 2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-preview {
+  flex: 1;
+  background: linear-gradient(135deg, var(--bg-card-hover), var(--bg-page));
+  position: relative;
+  overflow: hidden;
+}
+
+.project-preview::after {
+  content: '';
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  background: var(--bg-page);
+  border-radius: 12px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  opacity: 0.5;
+  border: 1px solid var(--border);
+}
+
+.tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* 6. Certifications */
+.card-certs {
+  grid-column: span 2;
+  grid-row: span 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-certs h3 {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+.cert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cert-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+body.light .cert-item {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.cert-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateX(4px);
+}
+
+body.light .cert-item:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.cert-icon {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cert-item h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.cert-item span {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* 7. Live Clock & Location Widget */
+.card-location {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+}
+
+.map-visual {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  background: #1a1a1a;
+  background-image: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.15) 1px, transparent 1px);
+  background-size: 16px 16px;
+  opacity: 0.4;
+}
+
+body.light .map-visual {
+  background: #e5e7eb;
+  background-image: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.15) 1px, transparent 1px);
+}
+
+.location-text {
+  position: absolute;
+  inset: 0;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  pointer-events: none;
+  z-index: 3;
+}
+
+#live-clock {
+  font-size: 2rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.5px;
+  color: var(--text-primary);
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+  padding: 4px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+body.light #live-clock {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.loc-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  opacity: 0.85;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background: var(--bg-card);
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+#status-text {
+  transition: opacity 0.5s ease;
+}
+
+/* Footer */
+.site-footer {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* Animations */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s var(--transition) forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Grid */
+@media (max-width: 1024px) {
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .card-profile,
+  .card-project,
+  .card-experience,
+  .card-certs,
+  .card-tech {
+    grid-column: span 1;
+    grid-row: auto;
+  }
+
+  .card-project {
+    flex-direction: column;
+  }
+
+  .project-preview {
+    height: 150px;
+  }
+
+  body {
+    padding: 1rem;
+  }
+}
